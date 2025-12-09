@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 960c60a3d578b3d41b957d87e3e9f39d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -844101390872841387
+    second: IntroStageXBot_0
+  - first:
+      213: -7930727731368869711
+    second: IntroStageXBot_1
+  - first:
+      213: 3724161227271821395
+    second: IntroStageXBot_2
+  - first:
+      213: 1978531870699240724
+    second: IntroStageXBot_3
+  - first:
+      213: 1388617596227874182
+    second: IntroStageXBot_4
+  - first:
+      213: -2066339459158873903
+    second: IntroStageXBot_5
+  - first:
+      213: -8304911089045040263
+    second: IntroStageXBot_6
+  - first:
+      213: -6315952190550222018
+    second: IntroStageXBot_7
+  - first:
+      213: -4535981388359437239
+    second: IntroStageXBot_8
+  - first:
+      213: 7263878974753755693
+    second: IntroStageXBot_9
+  - first:
+      213: -3492514196806339917
+    second: IntroStageXBot_10
+  - first:
+      213: -6822160085010895447
+    second: IntroStageXBot_11
+  - first:
+      213: -2777022871658491434
+    second: IntroStageXBot_12
+  - first:
+      213: -201284192871059104
+    second: IntroStageXBot_13
+  - first:
+      213: 107643899250817679
+    second: IntroStageXBot_14
+  - first:
+      213: -9133263088545409765
+    second: IntroStageXBot_15
+  - first:
+      213: -2554302102602187950
+    second: IntroStageXBot_16
+  - first:
+      213: 7982985138544112821
+    second: IntroStageXBot_17
+  - first:
+      213: 1091002260586132413
+    second: IntroStageXBot_18
+  - first:
+      213: 7204509337387954457
+    second: IntroStageXBot_19
+  - first:
+      213: -8842893729563850026
+    second: IntroStageXBot_20
+  - first:
+      213: -4810181895874317213
+    second: IntroStageXBot_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IntroStageXBot_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 110
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5537c9ad1462944f0800000000000000
+      internalID: -844101390872841387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_1
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 110
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b04b69a52560f190800000000000000
+      internalID: -7930727731368869711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_2
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 110
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358d1dd97e0eea330800000000000000
+      internalID: 3724161227271821395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_3
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 111
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d31d1f048257b10800000000000000
+      internalID: 1978531870699240724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_4
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 110
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68de408b85c554310800000000000000
+      internalID: 1388617596227874182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_5
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 109
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d86677b533e253e0800000000000000
+      internalID: -2066339459158873903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_6
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 126
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9739446ad570fbc80800000000000000
+      internalID: -8304911089045040263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_7
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 126
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b57ef22fa3958a0800000000000000
+      internalID: -6315952190550222018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_8
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 126
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9447d0fb5f4fc01c0800000000000000
+      internalID: -4535981388359437239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_9
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 126
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2250ad117b7ec460800000000000000
+      internalID: 7263878974753755693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_10
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 66
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2795697d8188fc0800000000000000
+      internalID: -3492514196806339917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_11
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 67
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ada31c4c81d251a0800000000000000
+      internalID: -6822160085010895447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_12
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 66
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d119a959680679d0800000000000000
+      internalID: -2777022871658491434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 66
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061f401d715e43df0800000000000000
+      internalID: -201284192871059104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_14
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 95
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a35195e8d6e7100800000000000000
+      internalID: 107643899250817679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_15
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 91
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15501f6c91204180800000000000000
+      internalID: -9133263088545409765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_16
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25bfc5d55cb4d8cd0800000000000000
+      internalID: -2554302102602187950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_17
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4f42610b249ce60800000000000000
+      internalID: 7982985138544112821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_18
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 13
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3726f86c4042f00800000000000000
+      internalID: 1091002260586132413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_19
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 19
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9117efb321f8bf360800000000000000
+      internalID: 7204509337387954457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_20
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 25
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da41de210bb74580800000000000000
+      internalID: -8842893729563850026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntroStageXBot_21
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 27
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36475671d0dce3db0800000000000000
+      internalID: -4810181895874317213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IntroStageXBot_0: -844101390872841387
+      IntroStageXBot_1: -7930727731368869711
+      IntroStageXBot_10: -3492514196806339917
+      IntroStageXBot_11: -6822160085010895447
+      IntroStageXBot_12: -2777022871658491434
+      IntroStageXBot_13: -201284192871059104
+      IntroStageXBot_14: 107643899250817679
+      IntroStageXBot_15: -9133263088545409765
+      IntroStageXBot_16: -2554302102602187950
+      IntroStageXBot_17: 7982985138544112821
+      IntroStageXBot_18: 1091002260586132413
+      IntroStageXBot_19: 7204509337387954457
+      IntroStageXBot_2: 3724161227271821395
+      IntroStageXBot_20: -8842893729563850026
+      IntroStageXBot_21: -4810181895874317213
+      IntroStageXBot_3: 1978531870699240724
+      IntroStageXBot_4: 1388617596227874182
+      IntroStageXBot_5: -2066339459158873903
+      IntroStageXBot_6: -8304911089045040263
+      IntroStageXBot_7: -6315952190550222018
+      IntroStageXBot_8: -4535981388359437239
+      IntroStageXBot_9: 7263878974753755693
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,3744 @@
+fileFormatVersion: 2
+guid: 00a5a27043f45c3498f33d72bf4e3c2e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2441065200603227090
+    second: zero_leviathan_0
+  - first:
+      213: 8269753536814046345
+    second: zero_leviathan_1
+  - first:
+      213: -8367083051954307486
+    second: zero_leviathan_2
+  - first:
+      213: 5813519068123550496
+    second: zero_leviathan_3
+  - first:
+      213: -2793276150814645206
+    second: zero_leviathan_4
+  - first:
+      213: 3384124081619812146
+    second: zero_leviathan_5
+  - first:
+      213: 3232181654339382529
+    second: zero_leviathan_6
+  - first:
+      213: -8457130517712509852
+    second: zero_leviathan_7
+  - first:
+      213: 8747322942110948009
+    second: zero_leviathan_8
+  - first:
+      213: 5779073860078301911
+    second: zero_leviathan_9
+  - first:
+      213: 5160089425412274939
+    second: zero_leviathan_10
+  - first:
+      213: 3439914461222308931
+    second: zero_leviathan_11
+  - first:
+      213: -1681972857764053108
+    second: zero_leviathan_12
+  - first:
+      213: 4058011530672691917
+    second: zero_leviathan_13
+  - first:
+      213: 1360030532035478061
+    second: zero_leviathan_14
+  - first:
+      213: -2854716732817113912
+    second: zero_leviathan_15
+  - first:
+      213: -8724339773445205686
+    second: zero_leviathan_16
+  - first:
+      213: 9191844480123015735
+    second: zero_leviathan_17
+  - first:
+      213: 4116115779660165125
+    second: zero_leviathan_18
+  - first:
+      213: 7270855426891197332
+    second: zero_leviathan_19
+  - first:
+      213: -569327275041379681
+    second: zero_leviathan_20
+  - first:
+      213: 7368626143157839467
+    second: zero_leviathan_21
+  - first:
+      213: 592021907428205238
+    second: zero_leviathan_22
+  - first:
+      213: 1261141798671163946
+    second: zero_leviathan_23
+  - first:
+      213: -3098417740022782040
+    second: zero_leviathan_24
+  - first:
+      213: -3750273716480099167
+    second: zero_leviathan_25
+  - first:
+      213: -4485913255793734200
+    second: zero_leviathan_26
+  - first:
+      213: 3738696901819767129
+    second: zero_leviathan_27
+  - first:
+      213: 5281620041302035862
+    second: zero_leviathan_28
+  - first:
+      213: -6036055164813001665
+    second: zero_leviathan_29
+  - first:
+      213: -7527823470930308807
+    second: zero_leviathan_30
+  - first:
+      213: -8368746653320198371
+    second: zero_leviathan_31
+  - first:
+      213: 463638278468502731
+    second: zero_leviathan_32
+  - first:
+      213: -4086256920856736796
+    second: zero_leviathan_33
+  - first:
+      213: 112152411907726394
+    second: zero_leviathan_34
+  - first:
+      213: 3821471462826061834
+    second: zero_leviathan_35
+  - first:
+      213: -5131916071517397252
+    second: zero_leviathan_36
+  - first:
+      213: 8399570028249848738
+    second: zero_leviathan_37
+  - first:
+      213: -7473760669249068066
+    second: zero_leviathan_38
+  - first:
+      213: -6661747354437928866
+    second: zero_leviathan_39
+  - first:
+      213: -4513557127344159634
+    second: zero_leviathan_40
+  - first:
+      213: 8736446499343322219
+    second: zero_leviathan_41
+  - first:
+      213: 6547497548390679865
+    second: zero_leviathan_42
+  - first:
+      213: 8017920938015208580
+    second: zero_leviathan_43
+  - first:
+      213: 8171905580309489731
+    second: zero_leviathan_44
+  - first:
+      213: -5426106567765558419
+    second: zero_leviathan_45
+  - first:
+      213: -926907352276648410
+    second: zero_leviathan_46
+  - first:
+      213: 7425176787974929523
+    second: zero_leviathan_47
+  - first:
+      213: -8743072707092381594
+    second: zero_leviathan_48
+  - first:
+      213: 6207184941177263283
+    second: zero_leviathan_49
+  - first:
+      213: -3782909930430388002
+    second: zero_leviathan_50
+  - first:
+      213: -6685154942368114279
+    second: zero_leviathan_51
+  - first:
+      213: 9026888580099108545
+    second: zero_leviathan_52
+  - first:
+      213: -7483121295704084055
+    second: zero_leviathan_53
+  - first:
+      213: -2573068838640552005
+    second: zero_leviathan_54
+  - first:
+      213: 6303139037430378607
+    second: zero_leviathan_55
+  - first:
+      213: -6597954689892988915
+    second: zero_leviathan_56
+  - first:
+      213: 8875682094035968465
+    second: zero_leviathan_57
+  - first:
+      213: -3407788902947204770
+    second: zero_leviathan_58
+  - first:
+      213: -2945395197347670322
+    second: zero_leviathan_59
+  - first:
+      213: -4257057346191054774
+    second: zero_leviathan_60
+  - first:
+      213: -2211311938929424798
+    second: zero_leviathan_61
+  - first:
+      213: 2393073851787399089
+    second: zero_leviathan_62
+  - first:
+      213: 3070820439485947633
+    second: zero_leviathan_63
+  - first:
+      213: -1552312936698973098
+    second: zero_leviathan_64
+  - first:
+      213: -8564433336100110927
+    second: zero_leviathan_65
+  - first:
+      213: 4602040634952331234
+    second: zero_leviathan_66
+  - first:
+      213: -3287537270307012250
+    second: zero_leviathan_67
+  - first:
+      213: -7112125267395090280
+    second: zero_leviathan_68
+  - first:
+      213: -8311686062073236511
+    second: zero_leviathan_69
+  - first:
+      213: 3445710853087233796
+    second: zero_leviathan_70
+  - first:
+      213: 5161771713105828426
+    second: zero_leviathan_71
+  - first:
+      213: -2599454450974074773
+    second: zero_leviathan_72
+  - first:
+      213: -251126594780765327
+    second: zero_leviathan_73
+  - first:
+      213: -875671024539304645
+    second: zero_leviathan_74
+  - first:
+      213: -3734145084316356227
+    second: zero_leviathan_75
+  - first:
+      213: -7687641241689181826
+    second: zero_leviathan_76
+  - first:
+      213: 5261284588377504496
+    second: zero_leviathan_77
+  - first:
+      213: 7872852530881842406
+    second: zero_leviathan_78
+  - first:
+      213: 3347258652202334756
+    second: zero_leviathan_79
+  - first:
+      213: -7137339776244955627
+    second: zero_leviathan_80
+  - first:
+      213: 8771119218599612324
+    second: zero_leviathan_81
+  - first:
+      213: 4700969528901951822
+    second: zero_leviathan_82
+  - first:
+      213: -7983232418690837776
+    second: zero_leviathan_83
+  - first:
+      213: 3165133355150954174
+    second: zero_leviathan_84
+  - first:
+      213: 701885205520795702
+    second: zero_leviathan_85
+  - first:
+      213: -8251536613456292391
+    second: zero_leviathan_86
+  - first:
+      213: -7483924826046690422
+    second: zero_leviathan_87
+  - first:
+      213: -2415661394407367740
+    second: zero_leviathan_88
+  - first:
+      213: 9212507497166379276
+    second: zero_leviathan_89
+  - first:
+      213: -3124806366641262355
+    second: zero_leviathan_90
+  - first:
+      213: -4879134114283649635
+    second: zero_leviathan_91
+  - first:
+      213: -350588210443371666
+    second: zero_leviathan_92
+  - first:
+      213: -2710729858027474178
+    second: zero_leviathan_93
+  - first:
+      213: -8496661520556581232
+    second: zero_leviathan_94
+  - first:
+      213: -6741924266234027687
+    second: zero_leviathan_95
+  - first:
+      213: 7833959393290054288
+    second: zero_leviathan_96
+  - first:
+      213: 6820052898752200095
+    second: zero_leviathan_97
+  - first:
+      213: -1482743482708167684
+    second: zero_leviathan_98
+  - first:
+      213: 4939294639223704708
+    second: zero_leviathan_99
+  - first:
+      213: 3497672496231405539
+    second: zero_leviathan_100
+  - first:
+      213: 4424471873930008402
+    second: zero_leviathan_101
+  - first:
+      213: -2410228290148445765
+    second: zero_leviathan_102
+  - first:
+      213: 7973655058353054475
+    second: zero_leviathan_103
+  - first:
+      213: -1044719077962335478
+    second: zero_leviathan_104
+  - first:
+      213: -7032093851155179330
+    second: zero_leviathan_105
+  - first:
+      213: 8494474864255297062
+    second: zero_leviathan_106
+  - first:
+      213: -4527442924180294088
+    second: zero_leviathan_107
+  - first:
+      213: -8111094749402425949
+    second: zero_leviathan_108
+  - first:
+      213: -8485038434784529769
+    second: zero_leviathan_109
+  - first:
+      213: 8502270198237141429
+    second: zero_leviathan_110
+  - first:
+      213: 1090065305162665267
+    second: zero_leviathan_111
+  - first:
+      213: 1941329641150968775
+    second: zero_leviathan_112
+  - first:
+      213: -1491510702314499651
+    second: zero_leviathan_113
+  - first:
+      213: -4367945373984705934
+    second: zero_leviathan_114
+  - first:
+      213: 2817775813153433928
+    second: zero_leviathan_115
+  - first:
+      213: 7030297761701992608
+    second: zero_leviathan_116
+  - first:
+      213: -8586519491790353403
+    second: zero_leviathan_117
+  - first:
+      213: 1865373010274550375
+    second: zero_leviathan_118
+  - first:
+      213: 6427368906058377861
+    second: zero_leviathan_119
+  - first:
+      213: -7418760929962654237
+    second: zero_leviathan_120
+  - first:
+      213: 3815997129177101958
+    second: zero_leviathan_121
+  - first:
+      213: 6807323688374022893
+    second: zero_leviathan_122
+  - first:
+      213: 3274719240098885593
+    second: zero_leviathan_123
+  - first:
+      213: -4755960361136886754
+    second: zero_leviathan_124
+  - first:
+      213: 8481398599229838321
+    second: zero_leviathan_125
+  - first:
+      213: 1220527041855706979
+    second: zero_leviathan_126
+  - first:
+      213: -4989852185406611457
+    second: zero_leviathan_127
+  - first:
+      213: 6694158020015409755
+    second: zero_leviathan_128
+  - first:
+      213: 4947727458200048350
+    second: zero_leviathan_129
+  - first:
+      213: 1450382775009703329
+    second: zero_leviathan_130
+  - first:
+      213: -5264535153958199996
+    second: zero_leviathan_131
+  - first:
+      213: -6699607624333302395
+    second: zero_leviathan_132
+  - first:
+      213: -1653608813942384277
+    second: zero_leviathan_133
+  - first:
+      213: -2820253652745665781
+    second: zero_leviathan_134
+  - first:
+      213: -3678464186445876673
+    second: zero_leviathan_135
+  - first:
+      213: -1103275962194791417
+    second: zero_leviathan_136
+  - first:
+      213: 4255159031323419418
+    second: zero_leviathan_137
+  - first:
+      213: 7452520424830645299
+    second: zero_leviathan_138
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zero_leviathan_0
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 1228
+        width: 35
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c1a7422289f1ed0800000000000000
+      internalID: -2441065200603227090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1228
+        width: 35
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98cd4d5d60114c270800000000000000
+      internalID: 8269753536814046345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_2
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1228
+        width: 35
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e72128b4622eb80800000000000000
+      internalID: -8367083051954307486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_3
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 1228
+        width: 35
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023d6768ac4cda050800000000000000
+      internalID: 5813519068123550496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_4
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1234
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a246f17e32a4c39d0800000000000000
+      internalID: -2793276150814645206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_5
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 1234
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f3bc02ce2d6fe20800000000000000
+      internalID: 3384124081619812146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_6
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 1234
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10dee6cf6140bdc20800000000000000
+      internalID: 3232181654339382529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_7
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1234
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46461a81a9c32aa80800000000000000
+      internalID: -8457130517712509852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_8
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1234
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aad52cdedbb46970800000000000000
+      internalID: 8747322942110948009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_9
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1162
+        width: 49
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d276b09e05633050800000000000000
+      internalID: 5779073860078301911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_10
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 1162
+        width: 48
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfab2fa3ef15c9740800000000000000
+      internalID: 5160089425412274939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_11
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1162
+        width: 49
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c82ee1af70dbf20800000000000000
+      internalID: 3439914461222308931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_12
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1158
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fff1be89e68a8e0800000000000000
+      internalID: -1681972857764053108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_13
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 1157
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca5f24acf3f05830800000000000000
+      internalID: 4058011530672691917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_14
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1158
+        width: 38
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2209a9209ccfd210800000000000000
+      internalID: 1360030532035478061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_15
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1156
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc7216a1420268d0800000000000000
+      internalID: -2854716732817113912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_16
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1162
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a419cf7133bece680800000000000000
+      internalID: -8724339773445205686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_17
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1139
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7321e5caaddff8f70800000000000000
+      internalID: 9191844480123015735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_18
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1137
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50036055e716f1930800000000000000
+      internalID: 4116115779660165125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_19
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 1131
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b2215fc7447e460800000000000000
+      internalID: 7270855426891197332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_20
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 1072
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9aa73a1cd75918f0800000000000000
+      internalID: -569327275041379681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_21
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 1067
+        width: 43
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b666491cf6e924660800000000000000
+      internalID: 7368626143157839467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_22
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 1068
+        width: 43
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2e183c9c8473800800000000000000
+      internalID: 592021907428205238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_23
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 1065
+        width: 43
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a222139b8c9708110800000000000000
+      internalID: 1261141798671163946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_24
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 1067
+        width: 44
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a76c284b753005d0800000000000000
+      internalID: -3098417740022782040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_25
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 1068
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac38b6bce954fbc0800000000000000
+      internalID: -3750273716480099167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_26
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1042
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cdc23749a5deb1c0800000000000000
+      internalID: -4485913255793734200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_27
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1040
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95912d3160582e330800000000000000
+      internalID: 3738696901819767129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_28
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1045
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d4460c1751c4940800000000000000
+      internalID: 5281620041302035862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_29
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 961
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3cb8a8decf9b3ca0800000000000000
+      internalID: -6036055164813001665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_30
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 958
+        width: 55
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931d953ff6cc78790800000000000000
+      internalID: -7527823470930308807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_31
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 961
+        width: 53
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d174c91224d3cdb80800000000000000
+      internalID: -8368746653320198371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_32
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 961
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4836cce8c2f6600800000000000000
+      internalID: 463638278468502731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_33
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 959
+        width: 48
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb4a5bfaf2ba47c0800000000000000
+      internalID: -4086256920856736796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_34
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 958
+        width: 68
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c967046027e8100800000000000000
+      internalID: 112152411907726394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_35
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 958
+        width: 51
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a003a056c08980530800000000000000
+      internalID: 3821471462826061834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_36
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 896
+        width: 51
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe5614e585c7c8b0800000000000000
+      internalID: -5131916071517397252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_37
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 897
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab99d71074419470800000000000000
+      internalID: 8399570028249848738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_38
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 897
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3af1dd44ed74890800000000000000
+      internalID: -7473760669249068066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_39
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 896
+        width: 32
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58345b9318bc83a0800000000000000
+      internalID: -6661747354437928866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_40
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 898
+        width: 40
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64083fd4bf9c51c0800000000000000
+      internalID: -4513557127344159634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_41
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 874
+        width: 40
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c4090bdc71e3970800000000000000
+      internalID: 8736446499343322219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_42
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 896
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935419384526dda50800000000000000
+      internalID: 6547497548390679865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_43
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 898
+        width: 40
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4843093cc90654f60800000000000000
+      internalID: 8017920938015208580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_44
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 898
+        width: 40
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348216424d0786170800000000000000
+      internalID: 8171905580309489731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_45
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 867
+        width: 23
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b7bea43d892b4b0800000000000000
+      internalID: -5426106567765558419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_46
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 858
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e3adf8ca6f223f0800000000000000
+      internalID: -926907352276648410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_47
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 854
+        width: 12
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cb8b9c2f68b0760800000000000000
+      internalID: 7425176787974929523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_48
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 863
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660885812bd5aa680800000000000000
+      internalID: -8743072707092381594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_49
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 851
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4560221d9542650800000000000000
+      internalID: 6207184941177263283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_50
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 869
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed826630677608bc0800000000000000
+      internalID: -3782909930430388002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_51
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 867
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99993b7dffe8933a0800000000000000
+      internalID: -6685154942368114279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_52
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 862
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce66db4653f54d70800000000000000
+      internalID: 9026888580099108545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_53
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 856
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1b56e24dc962890800000000000000
+      internalID: -7483121295704084055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_54
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 869
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7f332268f9a4cd0800000000000000
+      internalID: -2573068838640552005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_55
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 818
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f607fef1f8f397750800000000000000
+      internalID: 6303139037430378607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_56
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 818
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d084ec0ca2b5f64a0800000000000000
+      internalID: -6597954689892988915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_57
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 833
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d12f42d6d1cc2b70800000000000000
+      internalID: 8875682094035968465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_58
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 820
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51505a4c0a15b0d0800000000000000
+      internalID: -3407788902947204770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_59
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 728
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec653f26caadf17d0800000000000000
+      internalID: -2945395197347670322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_60
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 728
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48a0d306e4ebe4c0800000000000000
+      internalID: -4257057346191054774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_61
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 717
+        width: 74
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2660880f187df41e0800000000000000
+      internalID: -2211311938929424798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_62
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 717
+        width: 74
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf40193df7e53120800000000000000
+      internalID: 2393073851787399089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_63
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 724
+        width: 87
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe91987beebd9a20800000000000000
+      internalID: 3070820439485947633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_64
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 715
+        width: 82
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65470dbcb93157ae0800000000000000
+      internalID: -1552312936698973098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_65
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 732
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd3d33d145052980800000000000000
+      internalID: -8564433336100110927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_66
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 643
+        width: 33
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef2f38239bbddf30800000000000000
+      internalID: 4602040634952331234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_67
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 642
+        width: 35
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6614e7155425062d0800000000000000
+      internalID: -3287537270307012250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_68
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 637
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898e5de30c7ac4d90800000000000000
+      internalID: -7112125267395090280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_69
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 580
+        width: 94
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e33f815095f6ac80800000000000000
+      internalID: -8311686062073236511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_70
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 534
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40709f4c3cf91df20800000000000000
+      internalID: 3445710853087233796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_71
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 534
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4a155b560c42a740800000000000000
+      internalID: 5161771713105828426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_72
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 537
+        width: 64
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68d1e703f1ecebd0800000000000000
+      internalID: -2599454450974074773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_73
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 530
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173607c41b1d38cf0800000000000000
+      internalID: -251126594780765327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_74
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 536
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d7b3ab7ddf8d3f0800000000000000
+      internalID: -875671024539304645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_75
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 536
+        width: 62
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d717d8584d6ad2cc0800000000000000
+      internalID: -3734145084316356227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_76
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 536
+        width: 62
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7139748503005590800000000000000
+      internalID: -7687641241689181826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_77
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 536
+        width: 62
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa7a782576d30940800000000000000
+      internalID: 5261284588377504496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_78
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 536
+        width: 59
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec4f382aadf14d60800000000000000
+      internalID: 7872852530881842406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_79
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 506
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a7fd7720ad37e20800000000000000
+      internalID: 3347258652202334756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_80
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 505
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51647abe94313fc90800000000000000
+      internalID: -7137339776244955627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_81
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 502
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af4b3b357649b970800000000000000
+      internalID: 8771119218599612324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_82
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 506
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41e22631e23d3140800000000000000
+      internalID: 4700969528901951822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_83
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 507
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2dc84896cd53190800000000000000
+      internalID: -7983232418690837776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_84
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 426
+        width: 59
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe43845400dceb20800000000000000
+      internalID: 3165133355150954174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_85
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 426
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6384b2c20e89db900800000000000000
+      internalID: 701885205520795702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_86
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 426
+        width: 59
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5dec72b27ac7d80800000000000000
+      internalID: -8251536613456292391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_87
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 426
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b82c1b502c32890800000000000000
+      internalID: -7483924826046690422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_88
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 426
+        width: 59
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb59b0b2c8d97ed0800000000000000
+      internalID: -2415661394407367740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_89
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 426
+        width: 59
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09993b32c669df70800000000000000
+      internalID: 9212507497166379276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_90
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 426
+        width: 53
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0f77c5a2572a4d0800000000000000
+      internalID: -3124806366641262355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_91
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 414
+        width: 53
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9502a2bf55d94cb0800000000000000
+      internalID: -4879134114283649635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_92
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 414
+        width: 35
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b351e41e5722bf0800000000000000
+      internalID: -350588210443371666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_93
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 377
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef23a326e8d816ad0800000000000000
+      internalID: -2710729858027474178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_94
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 377
+        width: 15
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e9e724d5bc51a80800000000000000
+      internalID: -8496661520556581232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_95
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 377
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951e880a99fdf62a0800000000000000
+      internalID: -6741924266234027687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_96
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 377
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a63e5ef80d7bc60800000000000000
+      internalID: 7833959393290054288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_97
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 377
+        width: 12
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d7f7b2af1b5ae50800000000000000
+      internalID: 6820052898752200095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_98
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 367
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3772c88ac3c6be0800000000000000
+      internalID: -1482743482708167684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_99
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 363
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c8beb0e46eb8440800000000000000
+      internalID: 4939294639223704708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_100
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 356
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7d6869a9a3a8030800000000000000
+      internalID: 3497672496231405539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_101
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 365
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2571e4c3ab1e66d30800000000000000
+      internalID: 4424471873930008402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_102
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 342
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1da1ad3262d8ed0800000000000000
+      internalID: -2410228290148445765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_103
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 342
+        width: 15
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0361a2870d18ae60800000000000000
+      internalID: 7973655058353054475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_104
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 342
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b3bf3a8896081f0800000000000000
+      internalID: -1044719077962335478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_105
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 342
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8dfa666ebf86e90800000000000000
+      internalID: -7032093851155179330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_106
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 342
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626eb6522ef62e570800000000000000
+      internalID: 8494474864255297062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_107
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 232
+        width: 66
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836b06bd5aa4b21c0800000000000000
+      internalID: -4527442924180294088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_108
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 273
+        width: 12
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a51552cc4a9f6f80800000000000000
+      internalID: -8111094749402425949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_109
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 273
+        width: 12
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 792b12dcf761f3a80800000000000000
+      internalID: -8485038434784529769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_110
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 232
+        width: 82
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b99056c2b12ef570800000000000000
+      internalID: 8502270198237141429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_111
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 232
+        width: 90
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33dc230ae90b02f00800000000000000
+      internalID: 1090065305162665267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_112
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 232
+        width: 82
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c37db4e50df0fa10800000000000000
+      internalID: 1941329641150968775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_113
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 238
+        width: 82
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1d9d92be61d4be0800000000000000
+      internalID: -1491510702314499651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_114
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 255
+        width: 76
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272b45123d0f163c0800000000000000
+      internalID: -4367945373984705934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_115
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 278
+        width: 7
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849a2bf3c20ca1720800000000000000
+      internalID: 2817775813153433928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_116
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 286
+        width: 14
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8987fe092a09160800000000000000
+      internalID: 7030297761701992608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_117
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 283
+        width: 24
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c4edaf30e86d880800000000000000
+      internalID: -8586519491790353403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_118
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 286
+        width: 14
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7620403aed223e910800000000000000
+      internalID: 1865373010274550375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_119
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 278
+        width: 7
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a200667f9923950800000000000000
+      internalID: 6427368906058377861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_120
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 232
+        width: 56
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e587009d344b0990800000000000000
+      internalID: -7418760929962654237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_121
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 165
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686f284cb2525f430800000000000000
+      internalID: 3815997129177101958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_122
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 164
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2b2ace3d8787e50800000000000000
+      internalID: 6807323688374022893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_123
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 164
+        width: 38
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df2b357cc3227d20800000000000000
+      internalID: 3274719240098885593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_124
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 164
+        width: 39
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ce89cef3f6ffdb0800000000000000
+      internalID: -4755960361136886754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_125
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 172
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f31791f61bf3b570800000000000000
+      internalID: 8481398599229838321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_126
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 170
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3675190c0ee20f010800000000000000
+      internalID: 1220527041855706979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_127
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 171
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fffd12fefdb70cab0800000000000000
+      internalID: -4989852185406611457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_128
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 172
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ac955804d66ec50800000000000000
+      internalID: 6694158020015409755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_129
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 176
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2d577b8ebd9a440800000000000000
+      internalID: 4947727458200048350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_130
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 176
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a57ccc037bc02410800000000000000
+      internalID: 1450382775009703329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_131
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 176
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44dd3c09b2d90f6b0800000000000000
+      internalID: -5264535153958199996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_132
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 138
+        width: 174
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5856d199c563603a0800000000000000
+      internalID: -6699607624333302395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_133
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 138
+        width: 174
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69528f7b833d09e0800000000000000
+      internalID: -1653608813942384277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_134
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 138
+        width: 59
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03c893ce327cd8d0800000000000000
+      internalID: -2820253652745665781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_135
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 23
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32b5efcf4873fcc0800000000000000
+      internalID: -3678464186445876673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_136
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 24
+        width: 82
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704f6289b5060b0f0800000000000000
+      internalID: -1103275962194791417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_137
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 6
+        width: 174
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13e3dc189c5d0b30800000000000000
+      internalID: 4255159031323419418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zero_leviathan_138
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 6
+        width: 59
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334bf5b57dbac6760800000000000000
+      internalID: 7452520424830645299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zero_leviathan_0: -2441065200603227090
+      zero_leviathan_1: 8269753536814046345
+      zero_leviathan_10: 5160089425412274939
+      zero_leviathan_100: 3497672496231405539
+      zero_leviathan_101: 4424471873930008402
+      zero_leviathan_102: -2410228290148445765
+      zero_leviathan_103: 7973655058353054475
+      zero_leviathan_104: -1044719077962335478
+      zero_leviathan_105: -7032093851155179330
+      zero_leviathan_106: 8494474864255297062
+      zero_leviathan_107: -4527442924180294088
+      zero_leviathan_108: -8111094749402425949
+      zero_leviathan_109: -8485038434784529769
+      zero_leviathan_11: 3439914461222308931
+      zero_leviathan_110: 8502270198237141429
+      zero_leviathan_111: 1090065305162665267
+      zero_leviathan_112: 1941329641150968775
+      zero_leviathan_113: -1491510702314499651
+      zero_leviathan_114: -4367945373984705934
+      zero_leviathan_115: 2817775813153433928
+      zero_leviathan_116: 7030297761701992608
+      zero_leviathan_117: -8586519491790353403
+      zero_leviathan_118: 1865373010274550375
+      zero_leviathan_119: 6427368906058377861
+      zero_leviathan_12: -1681972857764053108
+      zero_leviathan_120: -7418760929962654237
+      zero_leviathan_121: 3815997129177101958
+      zero_leviathan_122: 6807323688374022893
+      zero_leviathan_123: 3274719240098885593
+      zero_leviathan_124: -4755960361136886754
+      zero_leviathan_125: 8481398599229838321
+      zero_leviathan_126: 1220527041855706979
+      zero_leviathan_127: -4989852185406611457
+      zero_leviathan_128: 6694158020015409755
+      zero_leviathan_129: 4947727458200048350
+      zero_leviathan_13: 4058011530672691917
+      zero_leviathan_130: 1450382775009703329
+      zero_leviathan_131: -5264535153958199996
+      zero_leviathan_132: -6699607624333302395
+      zero_leviathan_133: -1653608813942384277
+      zero_leviathan_134: -2820253652745665781
+      zero_leviathan_135: -3678464186445876673
+      zero_leviathan_136: -1103275962194791417
+      zero_leviathan_137: 4255159031323419418
+      zero_leviathan_138: 7452520424830645299
+      zero_leviathan_14: 1360030532035478061
+      zero_leviathan_15: -2854716732817113912
+      zero_leviathan_16: -8724339773445205686
+      zero_leviathan_17: 9191844480123015735
+      zero_leviathan_18: 4116115779660165125
+      zero_leviathan_19: 7270855426891197332
+      zero_leviathan_2: -8367083051954307486
+      zero_leviathan_20: -569327275041379681
+      zero_leviathan_21: 7368626143157839467
+      zero_leviathan_22: 592021907428205238
+      zero_leviathan_23: 1261141798671163946
+      zero_leviathan_24: -3098417740022782040
+      zero_leviathan_25: -3750273716480099167
+      zero_leviathan_26: -4485913255793734200
+      zero_leviathan_27: 3738696901819767129
+      zero_leviathan_28: 5281620041302035862
+      zero_leviathan_29: -6036055164813001665
+      zero_leviathan_3: 5813519068123550496
+      zero_leviathan_30: -7527823470930308807
+      zero_leviathan_31: -8368746653320198371
+      zero_leviathan_32: 463638278468502731
+      zero_leviathan_33: -4086256920856736796
+      zero_leviathan_34: 112152411907726394
+      zero_leviathan_35: 3821471462826061834
+      zero_leviathan_36: -5131916071517397252
+      zero_leviathan_37: 8399570028249848738
+      zero_leviathan_38: -7473760669249068066
+      zero_leviathan_39: -6661747354437928866
+      zero_leviathan_4: -2793276150814645206
+      zero_leviathan_40: -4513557127344159634
+      zero_leviathan_41: 8736446499343322219
+      zero_leviathan_42: 6547497548390679865
+      zero_leviathan_43: 8017920938015208580
+      zero_leviathan_44: 8171905580309489731
+      zero_leviathan_45: -5426106567765558419
+      zero_leviathan_46: -926907352276648410
+      zero_leviathan_47: 7425176787974929523
+      zero_leviathan_48: -8743072707092381594
+      zero_leviathan_49: 6207184941177263283
+      zero_leviathan_5: 3384124081619812146
+      zero_leviathan_50: -3782909930430388002
+      zero_leviathan_51: -6685154942368114279
+      zero_leviathan_52: 9026888580099108545
+      zero_leviathan_53: -7483121295704084055
+      zero_leviathan_54: -2573068838640552005
+      zero_leviathan_55: 6303139037430378607
+      zero_leviathan_56: -6597954689892988915
+      zero_leviathan_57: 8875682094035968465
+      zero_leviathan_58: -3407788902947204770
+      zero_leviathan_59: -2945395197347670322
+      zero_leviathan_6: 3232181654339382529
+      zero_leviathan_60: -4257057346191054774
+      zero_leviathan_61: -2211311938929424798
+      zero_leviathan_62: 2393073851787399089
+      zero_leviathan_63: 3070820439485947633
+      zero_leviathan_64: -1552312936698973098
+      zero_leviathan_65: -8564433336100110927
+      zero_leviathan_66: 4602040634952331234
+      zero_leviathan_67: -3287537270307012250
+      zero_leviathan_68: -7112125267395090280
+      zero_leviathan_69: -8311686062073236511
+      zero_leviathan_7: -8457130517712509852
+      zero_leviathan_70: 3445710853087233796
+      zero_leviathan_71: 5161771713105828426
+      zero_leviathan_72: -2599454450974074773
+      zero_leviathan_73: -251126594780765327
+      zero_leviathan_74: -875671024539304645
+      zero_leviathan_75: -3734145084316356227
+      zero_leviathan_76: -7687641241689181826
+      zero_leviathan_77: 5261284588377504496
+      zero_leviathan_78: 7872852530881842406
+      zero_leviathan_79: 3347258652202334756
+      zero_leviathan_8: 8747322942110948009
+      zero_leviathan_80: -7137339776244955627
+      zero_leviathan_81: 8771119218599612324
+      zero_leviathan_82: 4700969528901951822
+      zero_leviathan_83: -7983232418690837776
+      zero_leviathan_84: 3165133355150954174
+      zero_leviathan_85: 701885205520795702
+      zero_leviathan_86: -8251536613456292391
+      zero_leviathan_87: -7483924826046690422
+      zero_leviathan_88: -2415661394407367740
+      zero_leviathan_89: 9212507497166379276
+      zero_leviathan_9: 5779073860078301911
+      zero_leviathan_90: -3124806366641262355
+      zero_leviathan_91: -4879134114283649635
+      zero_leviathan_92: -350588210443371666
+      zero_leviathan_93: -2710729858027474178
+      zero_leviathan_94: -8496661520556581232
+      zero_leviathan_95: -6741924266234027687
+      zero_leviathan_96: 7833959393290054288
+      zero_leviathan_97: 6820052898752200095
+      zero_leviathan_98: -1482743482708167684
+      zero_leviathan_99: 4939294639223704708
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
